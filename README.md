@@ -2,7 +2,7 @@
 
 **Play your own SFZ instruments and SoundFonts, right where they are.** A free VST3 plugin for macOS from West 9 Studios.
 
-[**Download SL Instrument 1.0 (build 19)**](https://github.com/west9studios/SL-Instrument-Releases/releases/latest) · 2.1 MB · 26 December 2026 · macOS 13 or later, Apple silicon and Intel · no account or licence key
+[**Download SL Instrument 1.0 (build 20)**](https://github.com/west9studios/SL-Instrument-Releases/releases/latest) · 2.1 MB · 27 December 2026 · macOS 13 or later, Apple silicon and Intel · no account or licence key
 
 ![SL Instrument: sound, filter, playing controls and nine effects](Screenshots/SL_Instrument_main_GUI.png)
 
@@ -24,9 +24,7 @@ After that it tells you when there is a new version, and installs it when you sa
 
 ## What's new
 
-- About has been laid out afresh, across the whole panel. The other West 9 products are shown by their logos, the apps and then the plugins.
-- New in the family: SL Print, which reverses, mirrors, whips and folds back the notes of any VST3 instrument.
-- Installs in the folder where your other plugins are, for everyone who uses the Mac. The older copy in your own folder is removed for you. Your Mac may ask for its password.
+- New in the family: SL One Shot, which plays one-shots from your own folders, and single hits straight out of loops.
 
 ## More from West 9 Studios
 
@@ -46,3 +44,4 @@ After that it tells you when there is a new version, and installs it when you sa
 - [SL Groove Accomplice](https://github.com/west9studios/SL-Groove-Accomplice-Releases): patterns, chords and melodies for any instrument, in time with your song.
 - [SL Instrument](https://github.com/west9studios/SL-Instrument-Releases): play your own SFZ instruments and SoundFonts where they are, and build new ones.
 - [SL Print](https://github.com/west9studios/SL-Print-Releases): reverse, mirror, whip and fold back the notes of any VST3 instrument.
+- [SL One Shot](https://github.com/west9studios/SL-One-Shot-Releases): play one-shots from your own folders, and single hits straight out of loops.
