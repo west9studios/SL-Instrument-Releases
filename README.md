@@ -2,7 +2,7 @@
 
 **Play your own SFZ instruments and SoundFonts, right where they are.** A free VST3 plugin for macOS from West 9 Studios.
 
-[**Download SL Instrument 1.0 (build 20)**](https://github.com/west9studios/SL-Instrument-Releases/releases/latest) · 2.1 MB · 27 December 2026 · macOS 13 or later, Apple silicon and Intel · no account or licence key
+[**Download SL Instrument 1.0 (build 21)**](https://github.com/west9studios/SL-Instrument-Releases/releases/latest) · 2.1 MB · 27 December 2026 · macOS 13 or later, Apple silicon and Intel · no account or licence key
 
 ![SL Instrument: sound, filter, playing controls and nine effects](Screenshots/SL_Instrument_main_GUI.png)
 
@@ -24,7 +24,7 @@ After that it tells you when there is a new version, and installs it when you sa
 
 ## What's new
 
-- New in the family: SL One Shot, which plays one-shots from your own folders, and single hits straight out of loops.
+- Housekeeping only: the download page now shows just the newest version.
 
 ## More from West 9 Studios
 
