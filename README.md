@@ -2,7 +2,7 @@
 
 **Play your own SFZ instruments and SoundFonts, right where they are.** A free VST3 plugin for macOS from West 9 Studios.
 
-[**Download SL Instrument 1.0 (build 21)**](https://github.com/west9studios/SL-Instrument-Releases/releases/latest) · 2.1 MB · 27 December 2026 · macOS 13 or later, Apple silicon and Intel · no account or licence key
+[**Download SL Instrument 1.0.1 (build 24)**](https://github.com/west9studios/SL-Instrument-Releases/releases/latest) · 2.1 MB · 28 December 2026 · macOS 13 or later, Apple silicon and Intel · no account or licence key
 
 ![SL Instrument: sound, filter, playing controls and nine effects](Screenshots/SL_Instrument_main_GUI.png)
 
@@ -24,7 +24,8 @@ After that it tells you when there is a new version, and installs it when you sa
 
 ## What's new
 
-- Housekeeping only: the download page now shows just the newest version.
+- Small fixes and improvements, so everything works as it should.
+- New in the family: Wire Desk, which draws app, web and phone screens as wireframes, and Wax Lyrical, which helps you write songs.
 
 ## More from West 9 Studios
 
@@ -38,6 +39,8 @@ After that it tells you when there is a new version, and installs it when you sa
 - [Film Deck](https://github.com/west9studios/Film-Deck-Releases): edit video on your Mac.
 - [Film Player](https://github.com/west9studios/Film-Player-Releases): watch your films in almost any format, right where they are.
 - [Code Desk](https://github.com/west9studios/Code-Desk-Releases): lightweight code-editing for your Mac.
+- [Wire Desk](https://github.com/west9studios/Wire-Desk-Releases): draw screens as wireframes that people and AIs can build from.
+- [Wax Lyrical](https://github.com/west9studios/Wax-Lyrical-Releases): write songs with rhymes, syllables and ideas beside you.
 
 ### VST3 plugins
 
