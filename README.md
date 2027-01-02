@@ -2,7 +2,7 @@
 
 **Play your own SFZ instruments and SoundFonts, right where they are.** A free VST3 plugin for macOS from West 9 Studios.
 
-[**Download SL Instrument 1.0.1 (build 26)**](https://github.com/west9studios/SL-Instrument-Releases/releases/latest) · 2.1 MB · 28 December 2026 · macOS 13 or later, Apple silicon and Intel · no account or licence key
+[**Download SL Instrument 1.0.2 (build 32)**](https://github.com/west9studios/SL-Instrument-Releases/releases/latest) · 2.1 MB · 2 January 2027 · macOS 13 or later, Apple silicon and Intel · no account or licence key
 
 ![SL Instrument: sound, filter, playing controls and nine effects](Screenshots/SL_Instrument_main_GUI.png)
 
@@ -25,7 +25,14 @@ After that it tells you when there is a new version, and installs it when you sa
 ## What's new
 
 - Small fixes and improvements, so everything works as it should.
-- The other West 9 products are easier to look through: five in a row, in About and in Help.
+- About has a Footprint section: how hard the plugin is working, and how much memory its sounds take.
+- On an iPad, Footprint also shows what drawing the panel takes, and how much storage the copies use.
+- On an iPad, a folder you have opened stays open and stays there, even when the iPad is nearly full.
+- On an iPad, opening the same folder again shows what is new in it.
+- On an iPad, the key you press on the keyboard for searching lights up, and shows above your finger.
+- On an iPad, when a sample or instrument is missing because its folder was cleared away, you are told which folder to open again.
+- On an iPad, folders you only looked through no longer pile up. The copies StudioPort makes of them are cleared by themselves, and the new Copies page shows what is taking up room and clears the rest when you say so.
+- Ready to try on an iPad: an edition for StudioPort, with a panel made for a finger. It plays and builds the same instruments, and opens the same songs.
 
 ## More from West 9 Studios
 
