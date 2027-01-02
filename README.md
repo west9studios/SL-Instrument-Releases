@@ -1,8 +1,8 @@
 # SL Instrument
 
-**Play your own SFZ instruments and SoundFonts, right where they are.** A free VST3 plugin for macOS from West 9 Studios.
+**Play your own SFZ instruments and SoundFonts, right where they are.** A free VST3 plugin for macOS, and for iPad through StudioPort, from West 9 Studios.
 
-[**Download SL Instrument 1.0.2 (build 32)**](https://github.com/west9studios/SL-Instrument-Releases/releases/latest) · 2.1 MB · 2 January 2027 · macOS 13 or later, Apple silicon and Intel · no account or licence key
+[**Download SL Instrument 1.0.3 (build 35)**](https://github.com/west9studios/SL-Instrument-Releases/releases/latest) · 2.7 MB · 2 January 2027 · macOS 13 or later, Apple silicon and Intel · iPad edition included · no account or licence key
 
 ![SL Instrument: sound, filter, playing controls and nine effects](Screenshots/SL_Instrument_main_GUI.png)
 
@@ -21,18 +21,19 @@
 3. Open your DAW. SL Instrument is listed under West 9 Studios.
 
 After that it tells you when there is a new version, and installs it when you say so.
+### On an iPad
+
+The iPad edition is in the same download, in the folder called **iPad**. It needs the StudioPort app, which runs plugins like this one inside your iPad's music apps. You need a Mac to open the download.
+
+1. Send the zip in that folder to your iPad, by AirDrop or iCloud Drive. Leave it as a zip.
+2. In StudioPort: Library ▸ Add Device ▸ Choose File or Installer, and choose the zip.
+3. Open SL Instrument from StudioPort in your music app.
 
 ## What's new
 
 - Small fixes and improvements, so everything works as it should.
-- About has a Footprint section: how hard the plugin is working, and how much memory its sounds take.
-- On an iPad, Footprint also shows what drawing the panel takes, and how much storage the copies use.
-- On an iPad, a folder you have opened stays open and stays there, even when the iPad is nearly full.
-- On an iPad, opening the same folder again shows what is new in it.
-- On an iPad, the key you press on the keyboard for searching lights up, and shows above your finger.
-- On an iPad, when a sample or instrument is missing because its folder was cleared away, you are told which folder to open again.
-- On an iPad, folders you only looked through no longer pile up. The copies StudioPort makes of them are cleared by themselves, and the new Copies page shows what is taking up room and clears the rest when you say so.
-- Ready to try on an iPad: an edition for StudioPort, with a panel made for a finger. It plays and builds the same instruments, and opens the same songs.
+- New in the family: SL MIDI Pro, which previews your MIDI files in place, takes them apart and rebuilds their voices into new ones. About and Help open its page.
+- The iPad edition now comes with the download, in a folder called iPad, with how to add it to StudioPort.
 
 ## More from West 9 Studios
 
@@ -55,3 +56,4 @@ After that it tells you when there is a new version, and installs it when you sa
 - [SL Instrument](https://github.com/west9studios/SL-Instrument-Releases): play your own SFZ instruments and SoundFonts where they are, and build new ones.
 - [SL Print](https://github.com/west9studios/SL-Print-Releases): reverse, mirror, whip and fold back the notes of any VST3 instrument.
 - [SL One Shot](https://github.com/west9studios/SL-One-Shot-Releases): play one-shots from your own folders, and single hits straight out of loops.
+- [SL MIDI Pro](https://github.com/west9studios/SL-MIDI-Pro-Releases): preview MIDI files in place, take them apart, extract their voices, and rebuild them into new files.
